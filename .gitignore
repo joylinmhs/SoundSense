@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+/frontend/node_modules/
+
+# Production build
+/frontend/build/
+
+# Local env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Firebase credentials (keep private - use .example template instead)
+frontend/src/services/firebase.js
+
+# API keys and secrets
+*.key
+*.pem
+.api-key
+credentials.json
+secrets.json
+
+# Python env
+venv/
+.venv/
+env/
+ENV/
+pyvenv.cfg
+.python-version
+
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
